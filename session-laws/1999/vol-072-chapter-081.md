@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 14 OF THE DELAWARE CODE RELATING TO THE COLLECTION OF ENROLLMENT INFORMATION.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 81
+
+FORMERLY
+
+SENATE BILL NO. 35
+
+AN ACT TO AMEND TITLE 14 OF THE DELAWARE CODE RELATING TO THE COLLECTION OF ENROLLMENT INFORMATION.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend §2704(a), Title 14, Delaware Code by inserting the words "which includes homeschools and homeschool associations" after the words "private schools," as they appear therein.
+
+Approved June 25,1999
