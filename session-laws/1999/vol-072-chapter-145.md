@@ -1,0 +1,22 @@
+# AN ACT TO AMEND TITLE 19, DELAWARE CODE, CHAPTER 16 CREATING A STATUTE OF LIMITATIONS FOR THE FILING OF UNFAIR LABOR PRACTICE CHARGES UNDER THE POLICE OFFICERS' AND FIREFIGHTERS' EMPLOYMENT RELATIONS ACT.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 145
+
+FORMERLY
+
+SENATE BILL NO. 28
+
+AS AMENDED BY SENATE AMENDMENT NOS. 1 AND 2
+
+AN ACT TO AMEND TITLE 19, DELAWARE CODE, CHAPTER 16 CREATING A STATUTE OF LIMITATIONS FOR THE FILING OF UNFAIR LABOR PRACTICE CHARGES UNDER THE POLICE OFFICERS' AND FIREFIGHTERS' EMPLOYMENT RELATIONS ACT.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Title 19, Delaware Code, Chapter 16, §1608, by replacing the period (.) at the end of subsection (a) thereof with a semi-colon (;) and adding immediately thereafter the following:
+
+“provided, that no complaint shall issue based on any unfair labor practice occurring more than 180 days prior to the filing of the charge with the Board.”
+
+Approved July 12,1999
