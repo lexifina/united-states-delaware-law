@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 16 OF THE DELAWARE CODE RELATING TO SMOKING RESTRICTIONS.
+
+139th GENERAL ASSEMBLY
+
+
+CHAPTER 316
+
+FORMERLY
+
+SENATE BILL NO. 238
+
+AN ACT TO AMEND TITLE 16 OF THE DELAWARE CODE RELATING TO SMOKING RESTRICTIONS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend Title 16, Section 2903 (a) (3) of The Delaware Code by deleting the words "when occupied by passengers," after the word "transportation" and before "including"
+
+Approved June 25, 1998
