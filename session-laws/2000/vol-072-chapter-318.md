@@ -1,0 +1,22 @@
+# AN ACT TO AMEND TITLE 7 OF THE DELAWARE CODE RELATING TO DEBRIS DISPOSAL REMEDIATION.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 318
+
+FORMERLY
+
+SENATE BILL NO. 185
+
+AS AMENDED BY HOUSE AMENDMENT NO. 2 AND
+
+SENATE AMENDMENT NO. 1
+
+AN ACT TO AMEND TITLE 7 OF THE DELAWARE CODE RELATING TO DEBRIS DISPOSAL REMEDIATION.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE (Three-fifths of all members elected to each house thereof concurring therein):
+
+Section 3. This Act shall be effective only upon a specific appropriation by the General Assembly funding costs of this program.
+
+Approved June 20,2000
