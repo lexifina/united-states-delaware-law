@@ -1,0 +1,22 @@
+# AN ACT TO AMEND TITLE 31 OF THE DELAWARE CODE RELATING TO CHILD WELFARE.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 223
+
+FORMERLY
+
+HOUSE SUBSTITUTE NO. 1
+
+FOR
+
+HOUSE BILL NO. 83
+
+AN ACT TO AMEND TITLE 31 OF THE DELAWARE CODE RELATING TO CHILD WELFARE.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+AMEND § 307 (a), Title 31, Delaware Code, by inserting the wards "in any free, wage or boarding home or" after the words "procuring placement of such child",
+
+Approved July 14, 1995
