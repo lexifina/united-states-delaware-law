@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 7 OF THE DELAWARE CODE RELATING TO DEER HUNTING.
+
+142nd GENERAL ASSEMBLY
+
+
+CHAPTER 287
+
+FORMERLY
+
+HOUSE BILL NO. 69
+
+AN ACT TO AMEND TITLE 7 OF THE DELAWARE CODE RELATING TO DEER HUNTING.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Section 704(f) of Title 7 of the Delaware Code by striking the words "all-lead" from the first sentence of the original.
+
+Approved June 29, 2004
