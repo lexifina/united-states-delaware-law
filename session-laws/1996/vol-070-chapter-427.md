@@ -1,0 +1,22 @@
+# AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO STATE SYMBOLS.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 427
+
+FORMERLY
+
+HOUSE BILL NO. 479
+
+AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO STATE SYMBOLS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend Chapter 3 of Title 29 of the Delaware Code by adding thereto a new section to read:
+
+"§ 313. State fossil.
+
+The official State fossil is the belemnite."
+
+Approved July 2, 1996
