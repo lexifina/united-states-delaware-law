@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO THE ECONOMIC DEVELOPMENT TRAINING ACT.
+
+139th GENERAL ASSEMBLY
+
+
+CHAPTER 163
+
+FORMERLY
+
+SENATE BILL NO. 183
+
+AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO THE ECONOMIC DEVELOPMENT TRAINING ACT.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend Chapter 50, Title 29, of the Delaware Code by deleting Section 5070(g) and Section 5071 in their entirety.
+
+Section 2. Amend Chapter 50, Title 29, Section 5072(a) of the Delaware Code by deleting ", at the direction of the Board,".
+
+Approved July 9, 1997
