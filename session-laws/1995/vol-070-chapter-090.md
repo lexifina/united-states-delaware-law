@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO ADMINISTRATIVE PROCEDURES.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 90
+
+FORMERLY
+
+SENATE BILL NO. 125
+
+AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO ADMINISTRATIVE PROCEDURES.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend § 10102 (1), Title 29, of the Delaware Code by inserting the words ", school districts" between the words "counties" and "and other political subdivisions".
+
+Approved June 23, 1995
