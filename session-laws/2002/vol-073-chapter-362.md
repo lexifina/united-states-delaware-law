@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO RETAIL SALES OF MOTOR FUEL.
+
+141st GENERAL ASSEMBLY
+
+
+CHAPTER 362
+
+FORMERLY
+
+SENATE BILL NO. 381
+
+AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO RETAIL SALES OF MOTOR FUEL.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Section 2906, Title 6, Delaware Code by deleting subsection (a) in its entirety and by redesignating the remaining subsections accordingly.
+
+Approved July 08, 2002
