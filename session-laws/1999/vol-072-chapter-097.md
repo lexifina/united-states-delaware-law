@@ -1,0 +1,18 @@
+# AN ACT TO AMEND CHAPTER 63, TITLE 21 OF THE DELAWARE CODE RELATING TO MOTOR VEHICLE AUCTIONS.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 97
+
+FORMERLY
+
+HOUSE BILL NO. 274
+
+AN ACT TO AMEND CHAPTER 63, TITLE 21 OF THE DELAWARE CODE RELATING TO MOTOR VEHICLE AUCTIONS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend §6308, Chapter 63, Title 21 of the Delaware Code by striking the figure “10” as the same appears in the first sentence of subsection (e), and substituting the figure “30” in lieu thereof.
+
+Approved July 01,1999
