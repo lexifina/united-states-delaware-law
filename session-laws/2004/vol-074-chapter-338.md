@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 30 OF THE DELAWARE CODE RELATING TO PERSONAL INCOME TAX.
+
+142nd GENERAL ASSEMBLY
+
+
+CHAPTER 338
+
+FORMERLY
+
+HOUSE BILL NO. 356
+
+AN ACT TO AMEND TITLE 30 OF THE DELAWARE CODE RELATING TO PERSONAL INCOME TAX.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Title 30 of the Delaware Code by amending § 1113 by inserting after December 31, 1998 the following:
+
+“but before January 1, 2004; and $400 for tax years commencing after December 31, 2003”.
+
+Approved July 12, 2004
