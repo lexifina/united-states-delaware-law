@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 4 OF THE DELAWARE CODE RELATING TO REFUNDS OF TAX PAID BY IMPORTERS OR WHOLESALERS.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 374
+
+FORMERLY
+
+SENATE BILL NO. 75
+
+AN ACT TO AMEND TITLE 4 OF THE DELAWARE CODE RELATING TO REFUNDS OF TAX PAID BY IMPORTERS OR WHOLESALERS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 582(a), Title 4, of the Delaware Code by striking the phrase, “beer that is sold” as it appears therein and by inserting in lieu thereof the phrase, “alcoholic liquors that are sold”.
+
+Approved June 30,2000
