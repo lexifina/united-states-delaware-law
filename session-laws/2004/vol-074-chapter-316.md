@@ -1,0 +1,20 @@
+# AN ACT TO AMEND CHAPTER 48 OF TITLE 21 OF THE DELAWARE CODE RELATING TO CHILD SAFETY RESTRAINTS.
+
+142nd GENERAL ASSEMBLY
+
+
+CHAPTER 316
+
+FORMERLY
+
+HOUSE BILL NO. 481
+
+AN ACT TO AMEND CHAPTER 48 OF TITLE 21 OF THE DELAWARE CODE RELATING TO CHILD SAFETY RESTRAINTS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Chapter 48, §4803(c) of Title 21 of the Delaware Code by deleting same in its entirety.
+
+Section 2. Amend Chapter 48, § 4803(d), (e) and (f) by redesignating them as §4803(c), (d) and (e), respectively.
+
+Approved July 6, 2004
