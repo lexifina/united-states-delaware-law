@@ -1,0 +1,18 @@
+# AN ACT TO AMEND CHAPTER 88, TITLE 29 OF THE DELAWARE CODE RELATING TO THE OFFICE OF HANDICAPPED SERVICES.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 183
+
+FORMERLY
+
+SENATE BILL NO. 68
+
+AN ACT TO AMEND CHAPTER 88, TITLE 29 OF THE DELAWARE CODE RELATING TO THE OFFICE OF HANDICAPPED SERVICES.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend Title 29, §8831 of the Delaware Code striking the words "Office of Handicapped Services" as they appear in subsections 8831(c) and 8831(g) and substituting in lieu thereof the words "Office of Disability Affairs".
+
+Approved July 10, 1995
