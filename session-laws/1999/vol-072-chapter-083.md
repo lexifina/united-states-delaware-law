@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 11 OF THE DELAWARE CODE RELATING TO CRIMINAL JURISDICTION OF JUSTICE OF THE PEACE COURTS.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 83
+
+FORMERLY
+
+SENATE BILL NO. 103
+
+AN ACT TO AMEND TITLE 11 OF THE DELAWARE CODE RELATING TO CRIMINAL JURISDICTION OF JUSTICE OF THE PEACE COURTS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend §2702(42), Title 11, Delaware Code by deleting “; class A misdemeanor)” as it appears therein and by inserting in lieu thereof the following:
+
+“) only if punishable as a class A misdemeanor”.
+
+Approved June 25,1999
