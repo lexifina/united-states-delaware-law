@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 19 OF THE DELAWARE CODE RELATING TO WORKERS' COMPENSATION.
+
+142nd GENERAL ASSEMBLY
+
+
+CHAPTER 390
+
+FORMERLY
+
+HOUSE BILL NO. 506
+
+AN ACT TO AMEND TITLE 19 OF THE DELAWARE CODE RELATING TO WORKERS' COMPENSATION.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 2372(b), Title 19 of the Delaware Code by inserting the words “or Board” between “Department” and “may” as it appears in the first sentence of that subsection.
+
+Approved July 19, 2004
