@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 24 OF THE DELAWARE CODE RELATING TO PSYCHOLOGISTS.
+
+141st GENERAL ASSEMBLY
+
+
+CHAPTER 280
+
+FORMERLY
+
+HOUSE BILL NO. 322
+
+AN ACT TO AMEND TITLE 24 OF THE DELAWARE CODE RELATING TO PSYCHOLOGISTS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 3508, Subsection (a)(2), Chapter 35, Title 24 of the Delaware Code by striking the words "at least two years" and inserting the words "at least one year".
+
+Approved June 17, 2002
