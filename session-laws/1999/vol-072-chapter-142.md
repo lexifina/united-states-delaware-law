@@ -1,0 +1,20 @@
+# AN ACT TO AMEND CHAPTER 448, VOLUME 71 OF THE LAWS OF DELAWARE ENTITLED "AN ACT TO AMEND TITLE 12 AND TITLE 26 OF THE DELAWARE CODE RELATING TO COOPERATIVE ELECTRIC UTILITIES.".
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 142
+
+FORMERLY
+
+HOUSE BILL NO. 178
+
+AN ACT TO AMEND CHAPTER 448, VOLUME 71 OF THE LAWS OF DELAWARE ENTITLED "AN ACT TO AMEND TITLE 12 AND TITLE 26 OF THE DELAWARE CODE RELATING TO COOPERATIVE ELECTRIC UTILITIES.".
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Chapter 448, Volume 71 of the Laws of Delaware, by deleting Section 4 of said chapter and substituting in lieu thereof a new Section 4 to read as follows:
+
+“Section 4. This act shall apply to cooperative electric utility capital credits retired on or after January 1, 1994.”.
+
+Approved July 12,1999
