@@ -1,0 +1,22 @@
+# AN ACT TO AMEND CHAPTER 27, TITLE 21 OF THE DELAWARE CODE RELATING TO LICENSE QUALIFICATIONS.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 18
+
+FORMERLY
+
+SENATE BILL NO. 43
+
+AS AMENDED BY
+
+SENATE AMENDMENT NO. 1
+
+AN ACT TO AMEND CHAPTER 27, TITLE 21 OF THE DELAWARE CODE RELATING TO LICENSE QUALIFICATIONS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section1. Amend the last sentence of the first paragraph of Subsection 2707(6)(7), Title 21, Delaware Code, by deleting the word "revoke" and substituting in lieu thereof the word "suspend".
+
+Approved April 13, 1995
