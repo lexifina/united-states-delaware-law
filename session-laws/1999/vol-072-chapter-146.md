@@ -1,0 +1,22 @@
+# AN ACT TO AMEND TITLE 14, DELAWARE CODE, CHAPTER 40 CREATING A STATUTE OF LIMITATIONS FOR THE FILING OF UNFAIR LABOR PRACTICE CHARGES UNDER THE PUBLIC SCHOOL EMPLOYMENT RELATIONS ACT.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 146
+
+FORMERLY
+
+SENATE BILL NO. 29
+
+AS AMENDED BY SENATE AMENDMENT NOS. 1 AND 2
+
+AN ACT TO AMEND TITLE 14, DELAWARE CODE, CHAPTER 40 CREATING A STATUTE OF LIMITATIONS FOR THE FILING OF UNFAIR LABOR PRACTICE CHARGES UNDER THE PUBLIC SCHOOL EMPLOYMENT RELATIONS ACT.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+1. Amend Title 14, Delaware Code, Chapter 40, §4008, by replacing the period (.) at the end of subsection (a) thereof with a semi-colon (;) and adding immediately thereafter the following:
+
+”Provided, that no complaint shall issue based on any unfair labor practice occurring more than 180 days prior to the filing of the charge with the Board.”
+
+Approved July 12,1999
