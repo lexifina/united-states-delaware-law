@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE II OF TFIE DELAWARE CODE RELATING TO ARREST AND COMMITMENT AND THE POWERS OF THE CAPITOL POLICE.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 465
+
+FORMERLY
+
+HOUSE BILL NO. 515
+
+AN ACT TO AMEND TITLE II OF TFIE DELAWARE CODE RELATING TO ARREST AND COMMITMENT AND THE POWERS OF THE CAPITOL POLICE.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend § 1911, Title 11 of the Delaware Code, by inserting a new paragraph, and by redesignating the subsequent remaining paragraphs. The new paragraph shall read:
+
+"(5) A member of the Capitol Police;".
+
+Approved July 9, 1996
