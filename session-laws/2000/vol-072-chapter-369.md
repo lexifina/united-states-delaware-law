@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 9 OF THE DELAWARE CODE RELATING TO NEW CASTLE COUNTY.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 369
+
+FORMERLY
+
+HOUSE BILL NO. 533
+
+AN ACT TO AMEND TITLE 9 OF THE DELAWARE CODE RELATING TO NEW CASTLE COUNTY.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 1303 of Title 9 of the Delaware Code by deleting subsections (c) and (d) in their entirety and by redesignating subsection (e) as subsection (c)
+
+Approved June 30,2000
