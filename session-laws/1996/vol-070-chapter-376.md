@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 18, DELAWARE CODE, RELATING TO INSURER SIGNATURE REQUIREMENTS.
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 376
+
+FORMERLY
+
+HOUSE BILL NO. 538
+
+AN ACT TO AMEND TITLE 18, DELAWARE CODE, RELATING TO INSURER SIGNATURE REQUIREMENTS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend Section 527, Chapter 5, Title 18, Delaware Code, by deleting that Section in its entirety.
+
+Section 2. Amend Section 528, Chapter 5, Title 18, Delaware Code, by deleting that Section in its entirety.
+
+Approved June 21, 1996
