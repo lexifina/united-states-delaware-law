@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 15 OF THE DELAWARE CODE RELATING TO VOTING PROCEDURE.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 470
+
+FORMERLY
+
+HOUSE BILL NO. 527
+
+AN ACT TO AMEND TITLE 15 OF THE DELAWARE CODE RELATING TO VOTING PROCEDURE.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 4937(e), Title 15 of the Delaware Code, by striking the number “14” each time the same appears therein, and by substituting in lieu thereof the number “16”.
+
+Approved July 18, 2000
