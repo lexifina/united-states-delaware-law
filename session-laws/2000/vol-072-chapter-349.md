@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 4 OF THE DELAWARE CODE RELATING TO CRIMINAL OFENSES AND PENALTIES INVOLVING ALCOHOLIC LIQUORS.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 349
+
+FORMERLY
+
+SENATE BILL NO. 288
+
+AS AMENDED BY SENATE AMENDMENT NO. 1
+
+AN ACT TO AMEND TITLE 4 OF THE DELAWARE CODE RELATING TO CRIMINAL OFENSES AND PENALTIES INVOLVING ALCOHOLIC LIQUORS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE (Two-thirds of all members elected to each house thereof concurring therein):
+
+Section 1. Amend §904(a)(1), Title 4, Delaware Code by deleting the words “be fined not more than $250” and inserting in lieu thereof the words “be fined not less than $250 nor more than $500”.
+
+Approved June 28,2000
