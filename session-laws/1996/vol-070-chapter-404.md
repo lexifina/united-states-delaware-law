@@ -1,0 +1,18 @@
+# AN ACT TO AMEND CHAPTER 53, TITLE 24 OF THE DELAWARE CODE RELATING TO THE MASSAGE/BODYWORK PRACTITIONER ACT
+
+138th GENERAL ASSEMBLY
+
+
+CHAPTER 404
+
+FORMERLY
+
+HOUSE BILL NO. 474
+
+AN ACT TO AMEND CHAPTER 53, TITLE 24 OF THE DELAWARE CODE RELATING TO THE MASSAGE/BODYWORK PRACTITIONER ACT
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend subsection (b), §5305, Chapter 53, Title 24 of the Delaware Code by striking the words "with a maximum of 1 member from the same national organization or school" as the same appear in said subsection (b).
+
+Approved June 27, 1996
