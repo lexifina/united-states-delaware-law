@@ -1,0 +1,22 @@
+# AN ACT TO AMEND TITLES 9 AND 10 OF THE DELAWARE CODE RELATING TO COUNTIES AND COURTS AND JUDICIAL PROCEDURE.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 26
+
+FORMERLY
+
+HOUSE BILL NO. 40
+
+AN ACT TO AMEND TITLES 9 AND 10 OF THE DELAWARE CODE RELATING TO COUNTIES AND COURTS AND JUDICIAL PROCEDURE.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 9613, Title 9 of the Delaware Code by striking § 9613 in its entirety.
+
+Section 2. Amend § 2310, Title 10 of the Delaware Code by striking § 2310 in its entirety.
+
+Section 3. Amend § 2311, Title 10 of the Delaware code by striking § 2311 in its entirety.
+
+Approved May 12,1999
