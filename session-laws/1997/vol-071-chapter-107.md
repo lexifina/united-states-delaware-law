@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO LICENSE QUALIFICATIONS.
+
+139th GENERAL ASSEMBLY
+
+
+CHAPTER 107
+
+FORMERLY
+
+SENATE BILL NO. 125
+
+AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO LICENSE QUALIFICATIONS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Amend § 2707 (b) (7), Title 21, of the Delaware Code by striking the words "in this State" in the first sentence of the first paragraph and the first sentence in the second paragraph.
+
+Approved June 30, 1997
