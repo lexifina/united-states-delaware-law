@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 16 OF THE DELAWARE CODE RELATING TO EMERGENCY MEDICAL SERVICES SYSTEMS.
+
+142nd GENERAL ASSEMBLY
+
+
+CHAPTER 261
+
+FORMERLY
+
+SENATE BILL NO. 264
+
+AN ACT TO AMEND TITLE 16 OF THE DELAWARE CODE RELATING TO EMERGENCY MEDICAL SERVICES SYSTEMS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 9703(a)(3), Title 16 of the Delaware Code by adding the phrase “, or at the discretion of the Secretary, the Director of Public Health” after the word “Services” as it appears therein.
+
+Approved June 18, 2004
