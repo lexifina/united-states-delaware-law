@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 30 OF THE DELAWARE CODE RELATING TO REALTY TRANSFER TAX.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 372
+
+FORMERLY
+
+HOUSE BILL NO. 551
+
+AN ACT TO AMEND TITLE 30 OF THE DELAWARE CODE RELATING TO REALTY TRANSFER TAX.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend §5401(1), Title 30 of the Delaware Code, by adding thereto a new paragraph to read:
+
+"w. Any conveyance between siblings, half-siblings, or step-siblings."
+
+Approved June 30,2000
