@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO COMMUNICATION DEVICES IN SCHOOL BUSES.
+
+142nd GENERAL ASSEMBLY
+
+
+CHAPTER 274
+
+FORMERLY
+
+HOUSE BILL NO. 379
+
+AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO COMMUNICATION DEVICES IN SCHOOL BUSES.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend § 4366, Title 21 of the Delaware Code by inserting the phrase “or receive calls for” after the word “for” and before the word “assistance” in the first sentence therein.
+
+Approved June 24, 2004
