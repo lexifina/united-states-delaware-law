@@ -1,0 +1,66 @@
+# AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO THE PLANE COORDINATE SYSTEM.
+
+140th GENERAL ASSEMBLY
+
+
+CHAPTER 95
+
+FORMERLY
+
+HOUSE BILL NO. 170
+
+AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO THE PLANE COORDINATE SYSTEM.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Chapter 55, Title 6, Delaware Code by deleting said chapter in its entirety, and inserting in lieu thereof the following:
+
+“CHAPTER 55. PLANE COORDINATE SYSTEM.
+
+§ 5501. Delaware Coordinate System.
+
+The Systems of plane coordinates which have been established by the National Ocean Service/National Geodetic Survey (formerly the United States Coast and Geodetic survey) or its successors for defining and stating the geographic positions or locations of points on the surface of the Earth within the State of Delaware are hereafter to be known and designated as the Delaware Coordinate System of 1927 and the Delaware Coordinate System of 1983, respectively.
+
+§ 5502. Definition of Delaware Coordinate System.
+
+(a) For defining the Delaware Coordinate System of 1927, the following definition by the National Ocean Service/National Geodetic Survey (formerly the United States Coast and Geodetic Survey) is adopted:
+
+The ‘Delaware Coordinate System of 1927’ is a transverse Mercator projection of the Clarke spheroid of 1866, having a central position meridian 75 o 25’ west of Greenwich, on which meridian the scale is set at one part in 200,000 too small. The origin of the coordinates is at the intersection of the meridian 75 o 25’ west of Greenwich and the parallel 38 o 20’ north latitude. This origin is given the coordinates: x = 500,000 feet and y = 0 feet.
+
+(b) For defining the Delaware Coordinate System of 1983, the following definition by the National Ocean Service/National Geodetic survey is adopted:
+
+The ‘Delaware Coordinate System of 1983’ is a transverse Mercator projection of the North American Datum of 1983, having a central meridian 75 o 25’ west of Greenwich, on which meridian the scale is set at one part in 200,000 too small. The origin of coordinates is at the intersection of the meridian 75 o 25’ west of Greenwich and the parallel 38 o 00’ north latitude. This origin is given the coordinates: N = 0 meters and E = 200,000 meters.
+
+§ 5503. Description of plane coordinates.
+
+The plane coordinate values for a point on the Earth’s surface, used to express the geographic position or location of such point in the appropriate zone of this system, shall consist of two distances, expressed in U. S. Survey Feet and expressed in meters and decimals of a meter when using the Delaware Coordinate System of 1983. When using the Delaware Coordinate System of 1927, one of these distances, to be known as the ‘x-coordinate,’ shall give the position in an east-and-west direction; the other, to be known as the ‘y-coordinate,’ shall give the position in a north-and-south direction. When using the Delaware Coordinate System of 1983, one of the distances, to be known as the ‘northing,’ of ‘N,’ shall give the position in a north-and-south direction; the other, to be known as the ‘easting’ or ‘E,’ shall give the position in an east-and- -west directional. In both cases these coordinates shall be made to depend upon and conform to plane rectangular coordinate values for the monument points of the North American National Geodetic Horizontal Network as published by the National Ocean Service/National Geodetic survey (formerly the United States Coast and Geodetic Survey) or its successors, and whose plane coordinates have been computed on the systems defined in this chapter. Any such station may be used for establishing a survey connection to either Delaware Coordinate System. The unit used to convert feet to meters shall be the United States survey foot, which is 39.37/12 feet for each meter.
+
+§ 5504. Triangulation or traverse stations.
+
+The position of the Delaware Coordinate System shall be as marked on the ground by Global Positioning System (GPS) of horizontal control stations established in conformity with standards adopted by the North American National Geodetic Horizontal Network as published by the National Ocean Service/National Geodetic Survey (formerly the United States Coast and Geodetic Survey) for first-order and second-order work, whose geodetic positions have been rigidly adjusted on the North American Datum of 1927 or the North American Datum of 1983, and whose coordinates have been computed on the systems defined in this chapter. Any such station may be used for establishing a survey connection with either Delaware Coordinate System.
+
+§ 5505. Standard for recording coordinates in public records.
+
+No coordinates based on either Delaware Coordinate System, purporting to define the position of a point on a land boundary, shall be presented to be recorded in any public land records or deed records unless such point is established in conformity with the standards of accuracy and specifications for first- or second- order geodetic surveying as prepared and published by the Federal Geodetic Control Committee (FGCC) of the United States Department of Commerce. Standards and specifications of the FGCC or its successor in force on the date of said survey shall apply. Publishing existing control stations, or the acceptance with intent to publish the newly established stations, by the National Ocean Service/National Geodetic Survey, shall constitute evidence of adherence to FGCC specifications. To meet local conditions, these limitations may be modified by the Secretary of the Department of Transportation in compliance with Chapter 101 of Title 29, Delaware Code, after consultation with the Office of State Planning Coordination, the Delaware Geographic Data committee, and the State Mapping Advisory Committee.
+
+§ 5506. Use of term ‘Delaware Coordinate System’.
+
+As established for use, the Delaware Coordinate System of 1927 or the Delaware Coordinate System of 1983 shall be named; and in any land description in which it is used, it shall be designated the ‘Delaware Coordinate System of 1927’ or ‘Delaware Coordinate System of 1983,’ as applicable.
+
+The use of the term ‘Delaware Coordinate System of 1927’ or ‘Delaware Coordinate System of 1983’ on any map, report of survey, or other document shall be limited to coordinates based on the Delaware Coordinate System as defined in this chapter.
+
+§ 5507. Reliance on description.
+
+(a) For purposes of describing the location of any survey station or land boundary corner in the State of Delaware, it shall be considered a complete, legal, and satisfactory description of such location to give the position of said survey station or land boundary corner on the system of plane coordinates defined in this chapter.
+
+(b) Nothing contained in this chapter shall require a purchaser or mortgagee of real property to rely wholly on a land description, any part of which depends exclusively upon either Delaware Coordinate System.
+
+(c) Nothing contained in this chapter shall require the exclusive use of the metric system as a descriptive element of official maps.
+
+§ 5508. Transitional use of Delaware Coordinate System of 1927; effective date of exclusive use of Delaware Coordinate System of 1983.
+
+The Delaware Coordinate System of 1927 shall not be used after a period beginning twelve months after the effective date of this act. Beginning on the date twelve months after the effective date of this act, the Delaware Coordinate System of 1983 shall be the sole system of plane coordinates used in this state.”
+
+Section 2. This Act shall not require revisions to maps or other documents accepted for recording before the effective date of this Act.
+
+Approved July 01,1999
