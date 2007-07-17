@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO TRAFFIC CONTROL SIGNAL PREEMPTION DEVICES
+
+144th GENERAL ASSEMBLY
+
+
+CHAPTER 137
+
+FORMERLY
+
+SENATE BILL NO. 43
+
+AN ACT TO AMEND TITLE 21 OF THE DELAWARE CODE RELATING TO TRAFFIC CONTROL SIGNAL PREEMPTION DEVICES
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE (Two-thirds of all members elected to each house thereof concurring therein):
+
+Section 1. Amend §4112A(b), Title 21, Delaware Code by inserting between the first and second sentences thereof the following:
+
+Approved July 17, 2007
