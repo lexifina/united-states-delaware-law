@@ -1,0 +1,20 @@
+# AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO FEES PAID TO THE CITY OF WILMINGTON
+
+144th GENERAL ASSEMBLY
+
+
+CHAPTER 285
+
+FORMERLY
+
+HOUSE BILL NO. 516
+
+AN ACT TO AMEND TITLE 29 OF THE DELAWARE CODE RELATING TO FEES PAID TO THE CITY OF WILMINGTON
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section Amend §2311(a), Title 29 of the Delaware Code by deleting the figure “30%” and substituting in lieu thereof the figure “23%”.
+
+Section 2. Section 1 of this Act shall take effect on July 1, 2008.
+
+Approved July 01, 2008
