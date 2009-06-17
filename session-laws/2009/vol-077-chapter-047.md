@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 13 OF THE DELAWARE CODE RELATING TO MARRIAGE.
+
+145th GENERAL ASSEMBLY
+
+
+CHAPTER 47
+
+FORMERLY
+
+SENATE BILL NO. 78
+
+AN ACT TO AMEND TITLE 13 OF THE DELAWARE CODE RELATING TO MARRIAGE.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE :
+
+Section 1. Amend Section §101(a), Title 13 of the Delaware Code by inserting "half brother, half sister," after "sister," and before "uncle".
+
+Approved June 17, 2009
