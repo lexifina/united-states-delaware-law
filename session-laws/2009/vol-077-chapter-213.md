@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO DEBT MANAGEMENT SERVICES.
+
+145th GENERAL ASSEMBLY
+
+
+CHAPTER 213
+
+FORMERLY
+
+HOUSE BILL NO. 232
+
+AN ACT TO AMEND TITLE 6 OF THE DELAWARE CODE RELATING TO DEBT MANAGEMENT SERVICES.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend § 2402A(9), Title 6 of the Delaware Code by inserting the word "unsecured" between the words "more" and "Creditors" in the definition of debt-management services.
+
+Approved October 05, 2009
