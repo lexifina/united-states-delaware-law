@@ -1,0 +1,18 @@
+# AN ACT TO AMEND TITLE 16 OF THE DELAWARE CODE RELATING TO CONTROLLED SUBSTANCES
+
+145th GENERAL ASSEMBLY
+
+
+CHAPTER 334
+
+FORMERLY
+
+HOUSE BILL NO. 382
+
+AN ACT TO AMEND TITLE 16 OF THE DELAWARE CODE RELATING TO CONTROLLED SUBSTANCES
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend § 4740, Title 16 of the Delaware Code by striking the word "licensed" where it appears before the words "pharmacy technician" in paragraph (a)(2).
+
+Approved July 02, 2010
