@@ -1,0 +1,24 @@
+# AN ACT TO AMEND TITLE 30 OF THE DELAWARE CODE RELATING TO THE ESTATE TAX.
+
+149th GENERAL ASSEMBLY
+
+
+CHAPTER 52
+
+FORMERLY
+
+HOUSE BILL NO. 16
+
+AS AMENDED BY
+
+HOUSE AMENDMENT NO. 1
+
+AN ACT TO AMEND TITLE 30 OF THE DELAWARE CODE RELATING TO THE ESTATE TAX.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Sections 1501 through 1507 of Title 30 of the Delaware Code are hereby repealed.
+
+Section 2. This Act shall be effective for estates of decedents dying after December 31, 2017.
+
+Approved July 2, 2017
