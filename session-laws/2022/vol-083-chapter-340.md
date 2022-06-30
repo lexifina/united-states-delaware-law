@@ -1,0 +1,24 @@
+# 83 Del. Laws c. 340
+
+151st GENERAL ASSEMBLY
+
+
+LAWS OF DELAWARE
+
+VOLUME 83
+
+CHAPTER 340
+
+151st GENERAL ASSEMBLY
+
+FORMERLY
+
+HOUSE BILL NO. 475
+
+A BOND AND CAPITAL IMPROVEMENTS ACT OF THE STATE OF DELAWARE AND CERTAIN OF ITS AUTHORITIES FOR THE FISCAL YEAR ENDING JUNE 30, 2023; AUTHORIZING THE ISSUANCE OF GENERAL OBLIGATION BONDS OF THE STATE; APPROPRIATING FUNDS FROM THE TRANSPORTATION TRUST FUND; AUTHORIZING THE ISSUANCE OF REVENUE BONDS OF THE DELAWARE TRANSPORTATION AUTHORITY; APPROPRIATING SPECIAL FUNDS OF THE DELAWARE TRANSPORTATION AUTHORITY; APPROPRIATING GENERAL FUNDS OF THE STATE; REPROGRAMMING CERTAIN FUNDS OF THE STATE; SPECIFYING CERTAIN PROCEDURES, CONDITIONS AND LIMITATIONS FOR THE EXPENDITURE OF SUCH FUNDS; AND AMENDING CERTAIN STATUTORY PROVISIONS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE (Three-fourths of all members elected to each house thereof concurring therein):
+
+Section 1. Fiscal Year 2022 2023 Capital Improvements Project Schedule Addendum. The General Assembly hereby authorizes the following projects in the following amounts for the purposes set forth in this Section and as described in the Fiscal Year 2022 2023 Governor’s Recommended Capital Budget and Project Information document. Any authorization balance (excluding Transportation Trust Fund balances) remaining unexpended or unencumbered by June 30, 2024 2025 , shall be subject to reversion or reauthorization.
+
+Approved June 30, 2022
