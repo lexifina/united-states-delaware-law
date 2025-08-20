@@ -1,0 +1,26 @@
+# AN ACT TO AMEND CHAPTER 472, VOLUME 83 OF THE LAWS OF DELAWARE RELATING TO CIVIL ACTIONS FOR TORTIOUS INJURIES, INCLUDING DEATH, TO LAWFULLY OWNED PETS.
+
+153rd GENERAL ASSEMBLY
+
+
+LAWS OF DELAWARE
+
+VOLUME 85
+
+CHAPTER 155
+
+153rd GENERAL ASSEMBLY
+
+FORMERLY
+
+SENATE BILL NO. 118
+
+AN ACT TO AMEND CHAPTER 472, VOLUME 83 OF THE LAWS OF DELAWARE RELATING TO CIVIL ACTIONS FOR TORTIOUS INJURIES, INCLUDING DEATH, TO LAWFULLY OWNED PETS.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF DELAWARE:
+
+Section 1. Amend Chapter 472, Volume 83 of the Laws of Delaware by making deletions as shown by strike through and insertions as shown by underline as follows:
+
+Section 3. This Act expires 3 years after its enactment into law; unless otherwise provided by a subsequent act of the General Assembly.
+
+Approved August 20, 2025
