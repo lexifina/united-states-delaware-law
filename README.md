@@ -45,7 +45,7 @@ The law of Delaware as a git history: one file per provision, with `git blame` a
 
 ## Dates
 
-The Delaware Code Online publishes only the current text. Each act is therefore one version, "oldest version available". The Code titles are dated 2026-10-01, the currency the site states ("acts enacted as of October 01, 2026, up to and including 85 Del. Laws, c. 550"); the Constitution is dated 2025-07-01, the date its index gives ("through July 1, 2025"). The session laws that made earlier changes are named in each section's last line but are not yet history here: later builds will add later versions on top.
+The Delaware Code Online publishes only the current text. Each act is therefore one version, "oldest version available". The Code titles are dated 2026-10-01, the currency the site states ("acts enacted as of October 01, 2026, up to and including 85 Del. Laws, c. 550"); the Constitution is dated 2025-07-01, the date its index gives ("through July 1, 2025"). The session laws that made earlier changes are named in each section's last line; since 2026-11-30 they are also held as enacted in `session-laws/`, though the sections' earlier versions are not rebuilt from them.
 
 ## How it is checked
 
@@ -57,7 +57,7 @@ The author of a commit is the law that made the change, with an e-mail address t
 
 ## Limits
 
-The Constitution and the whole Delaware Code (all 31 titles; reserved and repealed chapters with no text are left out). Municipal charters and the Administrative Code are not included. Only the session-law instruments listed below are included. There is no history before the dates above.
+The Constitution and the whole Delaware Code (all 31 titles; reserved and repealed chapters with no text are left out). Since 2026-11-30 the record also holds municipal charters (`local/`), the Delaware Administrative Code (`administrative-code/`) and the Register of Regulations (`register/`). Only the session-law instruments listed below are included. There is no history before the dates above.
 
 ## Laws of Delaware: as-enacted instruments
 

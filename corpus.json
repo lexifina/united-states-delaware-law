@@ -1,21 +1,22 @@
 {
- "corpus": "us/delaware/acts",
- "path": "united-states/delaware/acts",
- "scope": "selected-acts",
- "acts": 1517,
- "future_branch": "future",
- "publisher": "The Delaware Code Online (Delaware General Assembly)",
- "name": "United States (Delaware)",
- "language": "en",
- "coverage": "1517 acts of United States (Delaware), the current text of each as of 2026-11-13",
- "history": "current-only",
- "history_from": "2025-02-07",
- "record_to": "2026-11-13",
- "checked_on": "2026-11-13",
- "record_note": "Texts from The Delaware Code Online (Delaware General Assembly).",
- "in_force_trailer": "In-force",
- "citation": {
-  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
-  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
- }
+  "corpus": "us/delaware/acts",
+  "path": "united-states/delaware/acts",
+  "scope": "selected-acts",
+  "future_branch": "future",
+  "publisher": "The Delaware Code Online (Delaware General Assembly)",
+  "name": "Delaware law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "language": "en",
+  "coverage": "9,818 dated versions of 33,749 files from 1967-02-02 to 2026-12-01: constitution 226 files; code 24,843 files; session laws 7,152 files, 1995-2026; administrative code 961 files; register 500 files, 2004-2026; court rules 12 files; city codes (55 cities) 55 files",
+  "history": "current-only",
+  "history_from": "1967-02-02",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "record_note": "Texts from The Delaware Code Online (Delaware General Assembly). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-delaware-regulations-law, lexifina/united-states-delaware-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-delaware-law-pre-2026-12.",
+  "in_force_trailer": "In-force",
+  "citation": {
+    "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+    "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+  },
+  "label": "Delaware law",
+  "code": "US-DE"
 }
